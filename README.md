@@ -1,2 +1,38 @@
-# Oposiciones
-Repositorio de prácticas.
+# Oposiciones SAI
+## Programación
+[Programación en _typst_](progDidactica/prog.typ)
+
+[Programación en PDF](progDidactica/prog.pdf)
+
+[Referencias en Hayagriva](progDidactica/refs.yml)
+## Programas
+### Lenguaje C/C++
+[Factorial](clang/factorial.c)
+
+[holaMundo](clang/holaMundo.c)
+
+[``numericLimits`` en C++](clang/numericLimits.cpp)
+
+[Suma](clang/suma.c)
+### Shell ``sh``
+[Actualizar sistema Debian](shell/actualizarSistema.sh)
+
+[Arranque y `uptime`](shell/arranqueUptime.sh)
+
+[Ejercicio examen 2024](shell/ejercicioShellOpos24.sh)
+
+[Factorial recursivo](shell/factorialRecursivo.sh)
+
+[Información del sistema](shell/infoSistema.sh)
+
+[Suma](shell/suma.sh)
+## Web
+[Torres de Hanói](web/hanoi.html)
+### Ejercicio 3 opción 1 oposiciones 2021
+[``formulario.html``](web/opos21Opcion1Ejer3/formulario.html)
+
+[`funcionjs.js`](web/opos21Opcion1Ejer3/funcionjs.js)
+
+[`style.css`](web/opos21Opcion1Ejer3/style.css)
+
+[`index.html`](web/opos21Opcion1Ejer3/index.html)
