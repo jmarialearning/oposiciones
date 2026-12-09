@@ -26,7 +26,7 @@
 #align(horizon+center,text(size: 19pt, hyphenate: false)[*Programación didáctica*])
 #align(bottom+right, text(15pt)[
   Jesús María Mora Mur\
-  *Fecha*\
+  #datetime.today().display("[day padding:none]/[month]/[year]")\
   IFC302 Desarrollo de aplicaciones multiplataforma\
   0483 Sistemas Informáticos\
   Curso 2026-2027\
@@ -45,7 +45,7 @@
 #let grisTablas = luma(230)
 #table(
   align: horizon,
-  columns: (25%, auto, auto),
+  columns: (20%, auto, auto),
   table.cell(
     rowspan: 4,
     fill: grisTablas
