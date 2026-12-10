@@ -98,6 +98,21 @@ La presente programación didáctica se sustenta en la normativa expuesta a cont
 === Infraestructuras y recursos educativos
 = Desarrollo curricular
 == Duración, ubicación y distribución horaria
+El módulo profesional tiene una duración de 167 horas lectivas, impartidas en el primer curso del Grado Superior IFC302 de Desarrollo de Aplicaciones Multiplataforma. Ello implica la impartición de 5 horas semanales, distribuidas como se indica a continuación:
+#align(center)[#table(
+  columns: 2,
+  align: horizon,
+  fill: (x,y) =>
+    if y == 0 {
+      grisTablas
+    },
+  table.header()[Día de la semana][Horas],
+  [Lunes], [2],
+  [Martes], [],
+  [Miércoles], [2],
+  [Jueves], [1],
+  [Viernes], [],
+)]
 == Estándares de Competencias Profesionales (ECP)
 == Competencias profesionales y para la empleabilidad (CPE)
 == Objetivos generales (OG)
@@ -113,6 +128,8 @@ La presente programación didáctica se sustenta en la normativa expuesta a cont
 === Seguimiento de la FEOE
 = Metodología didáctica
 == Principios metodológicos
+En el desarrollo de la presente programación didáctica se harán uso de los siguientes principios metodológicos:
+- Aprendizaje centrado en el alumnado.
 == Estrategias metodológicas
 == Materiales y recursos didácticos
 == Agrupamientos
