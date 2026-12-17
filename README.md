@@ -15,6 +15,8 @@
 [``numericLimits`` en C++](clang/numericLimits.cpp)
 
 [Suma](clang/suma.c)
+
+[Proporción áurea](clang/aureo.c)
 ### Shell ``sh``
 [Actualizar sistema Debian](shell/actualizarSistema.sh)
 

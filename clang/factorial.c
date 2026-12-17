@@ -14,7 +14,7 @@ unsigned int factorial(unsigned int n){
 int main(){
     unsigned int num;
     printf("Introduce el argumento del factorial: ");
-    scanf("%d", &num);
+    scanf_s("%d", &num);
     printf("El factorial es %d\n", factorial(num));
     return 0;
 }
