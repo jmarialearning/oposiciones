@@ -20,7 +20,7 @@ int main(){
         case 2:
             float ladoLargo2;
             printf("\nIntroduce el lado largo:\t");
-            scanf_s("%f", &ladoLargo);
+            scanf_s("%f", &ladoLargo2);
             float ladoCorto2 = phi / ladoLargo2;
             printf("Tienes que dibujar el lado corto de %lf para un lado corto de %lf", ladoCorto2, ladoLargo2);
             break;
