@@ -3,7 +3,7 @@
 int main(){
     int tipoLado;
     printf("Introduce 1 si tienes el lado corto y 2 si tienes el largo.\t");
-    scanf("%d", &tipoLado); //Scanf está depreciada
+    scanf_s("%d", &tipoLado); //Scanf está depreciada
     if (tipoLado != 1 && tipoLado != 2){
         printf("\nError. Selecciona la opción correcta");
         return 1;
