@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="es">
+<body>
+	<div id="hello">HelloWorld!</div>
+	<span class="bye">Bye!</span>
+</body>
+<script>
+  function hello(){
+    document.getElementById("hello").addEventListener("mouseover", function(){ alert("Hello, hello"); });
+    document.querySelector(".bye").addEventListener("mouseover", function() { alert("Bye, bye"); });
+  }
+  hello();
+</script>
+</html>

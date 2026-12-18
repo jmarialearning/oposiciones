@@ -39,3 +39,13 @@
 [`style.css`](web/opos21Opcion1Ejer3/style.css)
 
 [`index.html`](web/opos21Opcion1Ejer3/index.html)
+
+### Ejercicio 3 opción 2 oposiciones 2021
+
+[`libros.html`](web/opos21Opcion2Ejer3/libros.html)
+
+[`libros.json`](web/opos21Opcion2Ejer3/libros.json)
+
+[`scriptLibros.js`](web/opos21Opcion2Ejer3/scriptLibros.js)
+
+[`style.css`](web/opos21Opcion2Ejer3/style.css)

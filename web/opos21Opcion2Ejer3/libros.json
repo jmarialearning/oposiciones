@@ -1,0 +1,41 @@
+{
+"noticia1": "Listado de libros más vendidos",
+"noticia2": "Otros libros de estos autores",
+"libros": [
+{
+"id": 1,
+"titulo": "Sira",
+"autor": "María Dueñas",
+"editorial": "Editorial Planeta",
+"otros": [
+"Las hijas del capitán",
+"El tiempo entre costuras",
+"La Templanza",
+"Misión Olvido"
+]
+},
+{
+"id": 2,
+"titulo": "Castellano",
+"autor": "Lorenzo Silva",
+"editorial": "Ediciones Destino",
+"otros": [
+"El nombre de los nuestros",
+"Hacernos adultos",
+"Diario de la alarma",
+"Donde uno cae"
+]
+},
+{
+"id": 3,
+"titulo": "Aquitania",
+"autor": "Eva García Sáenz de Urturi",
+"editorial": "Editorial Planeta",
+"otros": [
+"Los señores del tiempo",
+"Los ritos del agua",
+"El silencio de la ciudad blanca"
+]
+}
+]
+}

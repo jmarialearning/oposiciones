@@ -1,0 +1,21 @@
+html{
+    font-family: "trebuchet MS";
+}
+h1{
+    color: #4d5052;
+}
+#lista,
+.mas{
+    background-color: #ddd;
+    padding: 1rem 2rem;
+}
+#lista{
+    list-style-type: decimal;
+}
+#lista ul,
+#masLibros{
+    list-style-type: disc;
+}
+li::marker{
+    color: #869297;
+}
