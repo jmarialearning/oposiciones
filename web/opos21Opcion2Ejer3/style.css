@@ -1,5 +1,6 @@
 html{
     font-family: "trebuchet MS";
+    font-size: small;
 }
 h1{
     color: #4d5052;
@@ -9,13 +10,65 @@ h1{
     background-color: #ddd;
     padding: 1rem 2rem;
 }
-#lista{
-    list-style-type: decimal;
+#lista{ 
+    margin-left: 10%;
+    border-radius: 2%;
 }
-#lista ul,
-#masLibros{
-    list-style-type: disc;
+.mas { margin-left: 5%; }
+#lista ul{
+    list-style-type: circle;
 }
-li::marker{
+#lista li::marker{
     color: #869297;
+}
+.creadoJS li::marker {
+    color:#000
+}
+ol > li {
+    position: relative;
+    margin-left: 10px;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+ol > li + li {
+    margin-top: 16px;
+}
+ol > li + li::after{
+    content: "";
+    position: absolute;
+    padding-top: 5%;
+    padding-bottom: 5%;
+    top: -12px;
+    left: 50%;
+    width: 100vw;
+    border-top: 10px solid white;
+    transform: translateX(-50%);
+    z-index: 1;
+}
+ol > li::before {
+    /* Circulo de asterisco */
+    content: "*";
+    position: absolute;
+    left: -55px;
+    top: -16px;
+    width: 30px;
+    height: 30px;
+    border: 3px solid white;
+    border-radius: 50%;
+    background-color: #869297;
+    display: grid;
+    place-items: center;
+    font-size: 12px;
+    line-height: 1;
+    z-index: 2;
+}
+ol {
+    list-style: none;
+    padding-left: 0;
+}
+ul > li{
+    font-weight: normal;
+}
+li {
+    padding: 1%;
 }
