@@ -1,0 +1,127 @@
+{
+    "titulo": "Oposiciones 2021 opción A",
+    "contestaciones":[
+        {
+            "numero": 1,
+            "opcion":"d"
+        },
+        {
+            "numero": 2,
+            "opcion":"a"
+        },
+        {
+            "numero": 3,
+            "opcion": "a"
+        },
+        {
+            "numero": 4,
+            "opcion": "b"
+        },
+        {
+            "numero": 5,
+            "opcion": ""
+        },
+        {
+            "numero": 6,
+            "opcion": "b"
+        },
+        {
+            "numero": 7,
+            "opcion": ""
+        },
+        {
+            "numero": 8,
+            "opcion": "d"
+        },
+        {
+            "numero": 9,
+            "opcion": ""
+        },
+        {
+            "numero": 10,
+            "opcion": ""
+        },
+        {
+            "numero": 11,
+            "opcion": "a"
+        },
+        {
+            "numero": 12,
+            "opcion": ""
+        },
+        {
+            "numero": 13,
+            "opcion": "c"
+        },
+        {
+            "numero": 14,
+            "opcion": ""
+        },
+        {
+            "numero": 15,
+            "opcion": "c"
+        }
+    ],
+    "correctas":[
+        {
+            "numero": 1,
+            "opcion":"d"
+        },
+        {
+            "numero": 2,
+            "opcion":"a"
+        },
+        {
+            "numero": 3,
+            "opcion": "b"
+        },
+        {
+            "numero": 4,
+            "opcion": "b"
+        },
+        {
+            "numero": 5,
+            "opcion": "c"
+        },
+        {
+            "numero": 6,
+            "opcion": "b"
+        },
+        {
+            "numero": 7,
+            "opcion": "b"
+        },
+        {
+            "numero": 8,
+            "opcion": "d"
+        },
+        {
+            "numero": 9,
+            "opcion": "b"
+        },
+        {
+            "numero": 10,
+            "opcion": "c"
+        },
+        {
+            "numero": 11,
+            "opcion": "a"
+        },
+        {
+            "numero": 12,
+            "opcion": "b"
+        },
+        {
+            "numero": 13,
+            "opcion": "c"
+        },
+        {
+            "numero": 14,
+            "opcion": ""
+        },
+        {
+            "numero": 15,
+            "opcion": "c"
+        }
+    ]
+}
