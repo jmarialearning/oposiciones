@@ -31,6 +31,14 @@
 [Suma](shell/suma.sh)
 ## Web
 [Torres de Hanói](web/hanoi.html)
+## Tests. Aplicación con JSON.
+[HTML Principal `corregirTests.html`](tests/corregirTests.html)
+
+[Respuestas opción A 2021 `opos21a.json`](tests/opos21A.json)
+
+[JavaScript `tests.js`](tests/tests.js)
+
+[Hoja de estilos `style.css`](tests/style.css)
 ### Ejercicio 3 opción 1 oposiciones 2021
 [``formulario.html``](web/opos21Opcion1Ejer3/formulario.html)
 
